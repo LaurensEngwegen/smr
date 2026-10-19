@@ -1,0 +1,14 @@
+*pycache*
+.ipynb_checkpoints/
+log*/
+
+.vscode/
+unimals_100
+unimals_single_task_train
+
+output/*
+eval/tensorboard
+*.egg-info
+
+wandb/
+*.sif
